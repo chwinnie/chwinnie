@@ -1,6 +1,6 @@
 # Winnie Cheng
 
-Product manager and ex–frontend engineer who builds. Since Feb 2026: **2,881 commits** and **572 merged PRs** across my private AI projects, built with Claude Code.
+Product manager and ex–frontend engineer who builds. Since Feb 2026: **2,907 commits** and **574 merged PRs** across my private AI projects, built with Claude Code.
 
 ![Commits per day over the last year, across all my GitHub accounts](contributions.svg)
 
@@ -15,7 +15,7 @@ AI-driven courses where adults with apraxia learn to write their own songs and s
 ![Six levels of writing help, from tapping a sentence idea to typing on their own](images/faber-typing-ladder.png)
 
 - **Impact:** in beta with 6 families; 5 of 6 adults stayed engaged 30+ minutes vs. ~5 minutes on online courses
-- ~1,415 commits, ~273 merged PRs (May–Nov 2026); 591 spec decisions logged; 31 eval reports gating prompt changes
+- ~1,441 commits, ~275 merged PRs (May–Dec 2026); 637 spec decisions logged; 31 eval reports gating prompt changes
 - [Learn more & demo](https://vhelper-staging.vercel.app/about)
 
 ### SpeechBridge
