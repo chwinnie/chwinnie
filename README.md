@@ -1,6 +1,6 @@
 # Winnie Cheng
 
-Product manager and ex–frontend engineer who builds. Since Feb 2026: **2,907 commits** and **574 merged PRs** across my private AI projects, built with Claude Code.
+Product manager and ex–frontend engineer who builds. Since Feb 2026: **3,204 commits** and **600 merged PRs** across my private AI projects, built with Claude Code.
 
 ![Commits per day over the last year, across all my GitHub accounts](contributions.svg)
 
@@ -15,7 +15,7 @@ AI-driven courses where adults with apraxia learn to write their own songs and s
 ![Six levels of writing help, from tapping a sentence idea to typing on their own](images/faber-typing-ladder.png)
 
 - **Impact:** in beta with 6 families; 5 of 6 adults stayed engaged 30+ minutes vs. ~5 minutes on online courses
-- ~1,441 commits, ~275 merged PRs (May–Dec 2026); 637 spec decisions logged; 31 eval reports gating prompt changes
+- ~1,732 commits, ~299 merged PRs (May–Dec 2026); 673 spec decisions logged; 34 eval reports gating prompt changes
 - [Learn more & demo](https://vhelper-staging.vercel.app/about)
 
 ### SpeechBridge
@@ -23,7 +23,7 @@ AI-driven courses where adults with apraxia learn to write their own songs and s
 Turns speech-therapy transcripts into step-by-step guides that untrained aides follow between sessions. Guides include speech exercises and conversation starters built from photos of the person's day, so they practice talking about it out loud.
 
 - **Impact:** helped my previously nonverbal brother use 1–2 words spontaneously; used by 2 autistic adults
-- ~924 commits, ~185 merged PRs (May–Nov 2026); 195 spec decisions logged; local-LLM vs. Claude bake-off harness
+- ~930 commits, ~187 merged PRs (May–Dec 2026); 195 spec decisions logged; local-LLM vs. Claude bake-off harness
 
 ### DailyLivingGuides
 
